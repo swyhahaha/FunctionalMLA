@@ -1,0 +1,200 @@
+{"prompt": "### Instruction:\nGive three tips for staying healthy.\n\n### Response:", "task": "transmla_alpaca", "index": 0}
+{"prompt": "### Instruction:\nWhat are the three primary colors?\n\n### Response:", "task": "transmla_alpaca", "index": 1}
+{"prompt": "### Instruction:\nDescribe the structure of an atom.\n\n### Response:", "task": "transmla_alpaca", "index": 2}
+{"prompt": "### Instruction:\nHow can we reduce air pollution?\n\n### Response:", "task": "transmla_alpaca", "index": 3}
+{"prompt": "### Instruction:\nDescribe a time when you had to make a difficult decision.\n\n### Response:", "task": "transmla_alpaca", "index": 4}
+{"prompt": "### Instruction:\nIdentify the odd one out.\n\n### Input:\nTwitter, Instagram, Telegram\n\n### Response:", "task": "transmla_alpaca", "index": 5}
+{"prompt": "### Instruction:\nExplain why the following fraction is equivalent to 1/4\n\n### Input:\n4/16\n\n### Response:", "task": "transmla_alpaca", "index": 6}
+{"prompt": "### Instruction:\nWrite a short story in third person narration about a protagonist who has to make an important career decision.\n\n### Response:", "task": "transmla_alpaca", "index": 7}
+{"prompt": "### Instruction:\nRender a 3D model of a house\n\n### Response:", "task": "transmla_alpaca", "index": 8}
+{"prompt": "### Instruction:\nEvaluate this sentence for spelling and grammar mistakes\n\n### Input:\nHe finnished his meal and left the resturant\n\n### Response:", "task": "transmla_alpaca", "index": 9}
+{"prompt": "### Instruction:\nHow did Julius Caesar die?\n\n### Response:", "task": "transmla_alpaca", "index": 10}
+{"prompt": "### Instruction:\nWhat is the capital of France?\n\n### Response:", "task": "transmla_alpaca", "index": 11}
+{"prompt": "### Instruction:\nGenerate a list of ten items a person might need for a camping trip\n\n### Response:", "task": "transmla_alpaca", "index": 12}
+{"prompt": "### Instruction:\nDiscuss the causes of the Great Depression\n\n### Response:", "task": "transmla_alpaca", "index": 13}
+{"prompt": "### Instruction:\nClassify the following into animals, plants, and minerals\n\n### Input:\nOak tree, copper ore, elephant\n\n### Response:", "task": "transmla_alpaca", "index": 14}
+{"prompt": "### Instruction:\nExplain the use of word embeddings in Natural Language Processing\n\n### Response:", "task": "transmla_alpaca", "index": 15}
+{"prompt": "### Instruction:\nDescribe the function of a computer motherboard\n\n### Response:", "task": "transmla_alpaca", "index": 16}
+{"prompt": "### Instruction:\nReverse engineer this code to create a new version\n\n### Input:\ndef factorialize(num):\n  factorial = 1\n  for i in range(1, num):\n    factorial *= i\n  \n  return factorial\n\n### Response:", "task": "transmla_alpaca", "index": 17}
+{"prompt": "### Instruction:\nPropose an ethical solution to the problem of data privacy\n\n### Response:", "task": "transmla_alpaca", "index": 18}
+{"prompt": "### Instruction:\nGenerate three verbs that mean the same as \"to apologize\"\n\n### Response:", "task": "transmla_alpaca", "index": 19}
+{"prompt": "### Instruction:\nWhat does DNA stand for?\n\n### Response:", "task": "transmla_alpaca", "index": 20}
+{"prompt": "### Instruction:\nCompare and contrast the Cuban Missile Crisis and the Vietnam War.\n\n### Response:", "task": "transmla_alpaca", "index": 21}
+{"prompt": "### Instruction:\nGenerate a list of random words.\n\n### Response:", "task": "transmla_alpaca", "index": 22}
+{"prompt": "### Instruction:\nTranscribe the recording into text.\n\n### Input:\nRecording about the history of Waterloo\n\n### Response:", "task": "transmla_alpaca", "index": 23}
+{"prompt": "### Instruction:\nWho is the world's most famous painter?\n\n### Response:", "task": "transmla_alpaca", "index": 24}
+{"prompt": "### Instruction:\nExplain the concept of cogging torque.\n\n### Response:", "task": "transmla_alpaca", "index": 25}
+{"prompt": "### Instruction:\nLook up the boiling point of water.\n\n### Response:", "task": "transmla_alpaca", "index": 26}
+{"prompt": "### Instruction:\nDescribe the life and reign of King Charles II.\n\n### Response:", "task": "transmla_alpaca", "index": 27}
+{"prompt": "### Instruction:\nFind the area of a circle given its radius.\n\n### Input:\nRadius = 4\n\n### Response:", "task": "transmla_alpaca", "index": 28}
+{"prompt": "### Instruction:\nIdentify the lines of longitude that divides North and South America.\n\n### Response:", "task": "transmla_alpaca", "index": 29}
+{"prompt": "### Instruction:\nExplain the process of cellular respiration in plants.\n\n### Response:", "task": "transmla_alpaca", "index": 30}
+{"prompt": "### Instruction:\nRewrite the following sentence using active voice.\n\n### Input:\nThe news report was read by the captain.\n\n### Response:", "task": "transmla_alpaca", "index": 31}
+{"prompt": "### Instruction:\nGenerate a list of adjectives that describe a person as brave.\n\n### Response:", "task": "transmla_alpaca", "index": 32}
+{"prompt": "### Instruction:\nOutline the consequences of deforestation.\n\n### Response:", "task": "transmla_alpaca", "index": 33}
+{"prompt": "### Instruction:\nDevelop a plan to reduce electricity usage in a home.\n\n### Response:", "task": "transmla_alpaca", "index": 34}
+{"prompt": "### Instruction:\nArrange the words in the given sentence to form a grammatically correct sentence.\n\n### Input:\nquickly the brown fox jumped\n\n### Response:", "task": "transmla_alpaca", "index": 35}
+{"prompt": "### Instruction:\nAnalyze the given text for its tone.\n\n### Input:\nThe world has been greatly impacted by the COVID-19 pandemic and it has drastically changed our lives.\n\n### Response:", "task": "transmla_alpaca", "index": 36}
+{"prompt": "### Instruction:\nUse the given data to calculate the median.\n\n### Input:\n[2, 3, 7, 8, 10]\n\n### Response:", "task": "transmla_alpaca", "index": 37}
+{"prompt": "### Instruction:\nRewrite the given paragraph in a shorter, easier to understand form.\n\n### Input:\nAlthough it is generally accepted that the internet has allowed us to connect with people all over the world, there are still those people who are not familiar with its basic functions, who don’t understand why it has become so commonplace, or what its true capabilities are.\n\n### Response:", "task": "transmla_alpaca", "index": 38}
+{"prompt": "### Instruction:\nDesign a logo for a website about recycling.\n\n### Response:", "task": "transmla_alpaca", "index": 39}
+{"prompt": "### Instruction:\nGenerate a poem that expresses joy.\n\n### Response:", "task": "transmla_alpaca", "index": 40}
+{"prompt": "### Instruction:\nConvert the given equation into an algebraic expression.\n\n### Input:\n3x+5y=9\n\n### Response:", "task": "transmla_alpaca", "index": 41}
+{"prompt": "### Instruction:\nBrainstorm possible solutions to reduce water pollution.\n\n### Response:", "task": "transmla_alpaca", "index": 42}
+{"prompt": "### Instruction:\nExplain why the given definition is wrong.\n\n### Input:\nA mole is an animal that lives underground.\n\n### Response:", "task": "transmla_alpaca", "index": 43}
+{"prompt": "### Instruction:\nVariable x is defined as “4x + 2y = 10”. Find the value of x.\n\n### Response:", "task": "transmla_alpaca", "index": 44}
+{"prompt": "### Instruction:\nWrite a short paragraph about the given topic.\n\n### Input:\nThe importance of using renewable energy\n\n### Response:", "task": "transmla_alpaca", "index": 45}
+{"prompt": "### Instruction:\nExplain the concept of artificial intelligence in simple terms.\n\n### Response:", "task": "transmla_alpaca", "index": 46}
+{"prompt": "### Instruction:\nDesign an app for a delivery company.\n\n### Response:", "task": "transmla_alpaca", "index": 47}
+{"prompt": "### Instruction:\nSummarize the given passage.\n\n### Input:\nA recent study showed that global climate change is one of the most important challenges facing the world today. The consequences of global warming include rising sea levels, extreme weather events and biodiversity loss. Climate change is caused by human activities such as burning fossil fuels, and if unchecked will have long-term and devastating impacts on the planet.\n\n### Response:", "task": "transmla_alpaca", "index": 48}
+{"prompt": "### Instruction:\nExtract the facts from the paragraph.\n\n### Input:\nOnline education continues to become more popular for schools and students alike. Its advantages are generally lower costs, less commitment and the ability to study at a time, place and pace that suits the student.\n\n### Response:", "task": "transmla_alpaca", "index": 49}
+{"prompt": "### Instruction:\nEdit the following sentence to make it more concise.\n\n### Input:\nHe ran to the bus stop in order to catch the bus that was due to arrive in five minutes.\n\n### Response:", "task": "transmla_alpaca", "index": 50}
+{"prompt": "### Instruction:\nGenerate a poem with 10 lines.\n\n### Response:", "task": "transmla_alpaca", "index": 51}
+{"prompt": "### Instruction:\nConvert from celsius to fahrenheit.\n\n### Input:\nTemperature in Celsius: 15\n\n### Response:", "task": "transmla_alpaca", "index": 52}
+{"prompt": "### Instruction:\nArrange the given numbers in ascending order.\n\n### Input:\n2, 4, 0, 8, 3\n\n### Response:", "task": "transmla_alpaca", "index": 53}
+{"prompt": "### Instruction:\nCalculate the total surface area of a cube with a side length of 5 cm.\n\n### Response:", "task": "transmla_alpaca", "index": 54}
+{"prompt": "### Instruction:\nWhat is the force on a 1 kg mass due to the gravitational force?\n\n### Response:", "task": "transmla_alpaca", "index": 55}
+{"prompt": "### Instruction:\nProvide one example for a cultural practice.\n\n### Response:", "task": "transmla_alpaca", "index": 56}
+{"prompt": "### Instruction:\nGiven a set of numbers, find the maximum value.\n\n### Input:\nSet: {10, 3, 25, 6, 16}\n\n### Response:", "task": "transmla_alpaca", "index": 57}
+{"prompt": "### Instruction:\nGive two examples of a liquid.\n\n### Response:", "task": "transmla_alpaca", "index": 58}
+{"prompt": "### Instruction:\nWhat is the product of 6 and 2?\n\n### Response:", "task": "transmla_alpaca", "index": 59}
+{"prompt": "### Instruction:\nWhat type of plant is a skunk cabbage?\n\n### Response:", "task": "transmla_alpaca", "index": 60}
+{"prompt": "### Instruction:\nConvert the given binary number to its decimal equivalent.\n\n### Input:\n101101\n\n### Response:", "task": "transmla_alpaca", "index": 61}
+{"prompt": "### Instruction:\nName two types of desert biomes.\n\n### Response:", "task": "transmla_alpaca", "index": 62}
+{"prompt": "### Instruction:\nGiven a sentence, convert it into passive voice.\n\n### Input:\nThe dog barked at the alley cat.\n\n### Response:", "task": "transmla_alpaca", "index": 63}
+{"prompt": "### Instruction:\nTransform the following sentence into the passive voice\n\n### Input:\nI bought a book\n\n### Response:", "task": "transmla_alpaca", "index": 64}
+{"prompt": "### Instruction:\nCreate a dialog between two people who are discussing a scientific phenomenon\n\n### Input:\nHydropower\n\n### Response:", "task": "transmla_alpaca", "index": 65}
+{"prompt": "### Instruction:\nIdentify the most suitable adverb for the following sentence\n\n### Input:\nShe works\n\n### Response:", "task": "transmla_alpaca", "index": 66}
+{"prompt": "### Instruction:\nFind the main idea of the following passage\n\n### Input:\nClimate change is an increasingly contentious global issue. It is already having a drastic effect on the environment and human lives. We are already seeing an increase in extreme weather events and rising sea levels, both of which have a major impact on the planet.\n\n### Response:", "task": "transmla_alpaca", "index": 67}
+{"prompt": "### Instruction:\nAnalyze the tone of the following sentences\n\n### Input:\nI am so upset with you right now\n\n### Response:", "task": "transmla_alpaca", "index": 68}
+{"prompt": "### Instruction:\nConstruct an argument to defend the following statement\n\n### Input:\nAlternative energy sources are critical to solving the climate crisis\n\n### Response:", "task": "transmla_alpaca", "index": 69}
+{"prompt": "### Instruction:\nConvert the following sentence into the present continuous tense\n\n### Input:\nHe reads books\n\n### Response:", "task": "transmla_alpaca", "index": 70}
+{"prompt": "### Instruction:\nGive an example of a metaphor that uses the following object\n\n### Input:\nStars\n\n### Response:", "task": "transmla_alpaca", "index": 71}
+{"prompt": "### Instruction:\nDescribe the following person\n\n### Input:\nJohn\n\n### Response:", "task": "transmla_alpaca", "index": 72}
+{"prompt": "### Instruction:\nConstruct a mathematical problem with the following numbers\n\n### Input:\n21, 4\n\n### Response:", "task": "transmla_alpaca", "index": 73}
+{"prompt": "### Instruction:\nAim to reduce the following sentence without changing its meaning\n\n### Input:\nWhen he came in, he woke everyone up\n\n### Response:", "task": "transmla_alpaca", "index": 74}
+{"prompt": "### Instruction:\nIdentify the conjunctions in the following sentence\n\n### Input:\nShe wrote a letter and sealed it\n\n### Response:", "task": "transmla_alpaca", "index": 75}
+{"prompt": "### Instruction:\nRewrite the following sentence in the third person\n\n### Input:\nI am anxious\n\n### Response:", "task": "transmla_alpaca", "index": 76}
+{"prompt": "### Instruction:\nGenerate a list of business ideas for a food delivery service.\n\n### Response:", "task": "transmla_alpaca", "index": 77}
+{"prompt": "### Instruction:\nEdit the following sentence to improve clarity and flow.\n\n### Input:\nThe restaurant has great food though the prices are a bit hefty\n\n### Response:", "task": "transmla_alpaca", "index": 78}
+{"prompt": "### Instruction:\nImagine you are speaking with a customer who is unsatisfied with the product they bought from you. Construct a response that diffuses the situation.\n\n### Response:", "task": "transmla_alpaca", "index": 79}
+{"prompt": "### Instruction:\nExplain the concept of a bubble sort algorithm to a non-technical audience.\n\n### Response:", "task": "transmla_alpaca", "index": 80}
+{"prompt": "### Instruction:\nClassify the following incident as a breach of protocol. Output 1 for breach, and 0 for no breach.\n\n### Input:\nUsing a school laptop for personal use\n\n### Response:", "task": "transmla_alpaca", "index": 81}
+{"prompt": "### Instruction:\nGiven the following input, construct a creative story.\n\n### Input:\nA magic bow and arrow\n\n### Response:", "task": "transmla_alpaca", "index": 82}
+{"prompt": "### Instruction:\nGenerate a list of methods to reduce food waste.\n\n### Response:", "task": "transmla_alpaca", "index": 83}
+{"prompt": "### Instruction:\nPropose an idea for a self-driving car.\n\n### Response:", "task": "transmla_alpaca", "index": 84}
+{"prompt": "### Instruction:\nExplain the concept of a linear regression model using simple language.\n\n### Response:", "task": "transmla_alpaca", "index": 85}
+{"prompt": "### Instruction:\nConstruct a list of tips to help reduce stress.\n\n### Response:", "task": "transmla_alpaca", "index": 86}
+{"prompt": "### Instruction:\nWrite a review of a recent movie you watched.\n\n### Input:\nParasite (2019)\n\n### Response:", "task": "transmla_alpaca", "index": 87}
+{"prompt": "### Instruction:\nCreate a Twitter post to promote your new product.\n\n### Input:\nAlisha's All Natural Jam\n\n### Response:", "task": "transmla_alpaca", "index": 88}
+{"prompt": "### Instruction:\nGiven the following input, classify the verb as transitive or intransitive.\n\n### Input:\nimprove\n\n### Response:", "task": "transmla_alpaca", "index": 89}
+{"prompt": "### Instruction:\nGenerate a list of marketing strategies to promote a new mobile app.\n\n### Response:", "task": "transmla_alpaca", "index": 90}
+{"prompt": "### Instruction:\nRewrite the sentence to provide more clarity and flow.\n\n### Input:\nMaking the decision to rent a house was a wise choice\n\n### Response:", "task": "transmla_alpaca", "index": 91}
+{"prompt": "### Instruction:\nGive a description of the following customer segment.\n\n### Input:\nOnline shoppers in the US aged between 18-25\n\n### Response:", "task": "transmla_alpaca", "index": 92}
+{"prompt": "### Instruction:\nDesign a logo for a mobile application.\n\n### Response:", "task": "transmla_alpaca", "index": 93}
+{"prompt": "### Instruction:\nGenerate a list of country names in the western hemisphere.\n\n### Response:", "task": "transmla_alpaca", "index": 94}
+{"prompt": "### Instruction:\nTranslate the following phrase into French.\n\n### Input:\nI miss you\n\n### Response:", "task": "transmla_alpaca", "index": 95}
+{"prompt": "### Instruction:\nExplain what an API is.\n\n### Response:", "task": "transmla_alpaca", "index": 96}
+{"prompt": "### Instruction:\nCompute the area of a rectangle with length 10cm and width 5cm.\n\n### Response:", "task": "transmla_alpaca", "index": 97}
+{"prompt": "### Instruction:\nFind the capital of Spain.\n\n### Response:", "task": "transmla_alpaca", "index": 98}
+{"prompt": "### Instruction:\nClassify the following statement as true or false.\n\n### Input:\nThe Supreme Court is the highest court in the US.\n\n### Response:", "task": "transmla_alpaca", "index": 99}
+{"prompt": "### Instruction:\nDesign a database to record employee salaries.\n\n### Response:", "task": "transmla_alpaca", "index": 100}
+{"prompt": "### Instruction:\nIdentify the theme of the following book.\n\n### Input:\nThe book is about a small town in the Midwest and how people respond to a series of tragedies and unexpected events that shake their lives.\n\n### Response:", "task": "transmla_alpaca", "index": 101}
+{"prompt": "### Instruction:\nAssign each word in the sentence below to its part of speech.\n\n### Input:\nKittens often scamper around excitedly.\n\n### Response:", "task": "transmla_alpaca", "index": 102}
+{"prompt": "### Instruction:\nGenerate a password of 8 characters.\n\n### Response:", "task": "transmla_alpaca", "index": 103}
+{"prompt": "### Instruction:\nCreate a web page about robotics.\n\n### Response:", "task": "transmla_alpaca", "index": 104}
+{"prompt": "### Instruction:\nWhat is the most commonly shared type of content on social media?\n\n### Response:", "task": "transmla_alpaca", "index": 105}
+{"prompt": "### Instruction:\nWhat is the main idea of this text?\n\n### Input:\nThe robotics industry has become one of the fastest growing sectors in today’s economy. Robotics technology is being applied in various industries and applications, such as manufacturing, healthcare, and defense.\n\n### Response:", "task": "transmla_alpaca", "index": 106}
+{"prompt": "### Instruction:\nGenerate a list of present continuous verbs.\n\n### Response:", "task": "transmla_alpaca", "index": 107}
+{"prompt": "### Instruction:\nThink of a phrase or idiom containing the word \"sleep\".\n\n### Response:", "task": "transmla_alpaca", "index": 108}
+{"prompt": "### Instruction:\nMake a prediction about what will happen in the next paragraph.\n\n### Input:\nMary had been living in the small town for many years and had never seen anything like what was coming.\n\n### Response:", "task": "transmla_alpaca", "index": 109}
+{"prompt": "### Instruction:\nGenerate a headline for the following article.\n\n### Input:\nThis article discusses the future of renewable energy sources in the US.\n\n### Response:", "task": "transmla_alpaca", "index": 110}
+{"prompt": "### Instruction:\nWhat type of punctuation should be used at the end of the following sentence?\n\n### Input:\nLet's look at the bird\n\n### Response:", "task": "transmla_alpaca", "index": 111}
+{"prompt": "### Instruction:\nIdentify the incorrect word and suggest a better version.\n\n### Input:\nThe waitress served a humonguous burger.\n\n### Response:", "task": "transmla_alpaca", "index": 112}
+{"prompt": "### Instruction:\nRewrite this sentence using the third person point of view.\n\n### Input:\nI went to the store.\n\n### Response:", "task": "transmla_alpaca", "index": 113}
+{"prompt": "### Instruction:\nChange this sentence into the future tense.\n\n### Input:\nShe walks to school.\n\n### Response:", "task": "transmla_alpaca", "index": 114}
+{"prompt": "### Instruction:\nSummarize the following article in your own words.\n\n### Input:\nThe internet has become a critical part of modern life and it has revolutionized the way we communicate and conduct business. It has enabled the spread of ideas and experiences quickly, globally, and cheaply.\n\n### Response:", "task": "transmla_alpaca", "index": 115}
+{"prompt": "### Instruction:\nWhat is the meaning of the following idiom?\n\n### Input:\nIt’s raining cats and dogs\n\n### Response:", "task": "transmla_alpaca", "index": 116}
+{"prompt": "### Instruction:\nGenerate a sentence using the following words in the correct order.\n\n### Input:\nhouse on fire\n\n### Response:", "task": "transmla_alpaca", "index": 117}
+{"prompt": "### Instruction:\nIs the sentence grammatically correct?\n\n### Input:\nThe boy was playing with her toys.\n\n### Response:", "task": "transmla_alpaca", "index": 118}
+{"prompt": "### Instruction:\nClassify the relationship between John and Mary.\n\n### Input:\nJohn and Mary are siblings.\n\n### Response:", "task": "transmla_alpaca", "index": 119}
+{"prompt": "### Instruction:\nIdentify the language used in the given sentence.\n\n### Input:\nIl est incroyable.\n\n### Response:", "task": "transmla_alpaca", "index": 120}
+{"prompt": "### Instruction:\nGenerate a summary of the given article.\n\n### Input:\nBetween 1989 and 2019, the size of the U.S. economy, measured in terms of the gross domestic product (GDP), more than doubled. The growth was faster than in the prior two decades, driven in part by the dramatic expansion of the information technology sector in the 1990s and early 2000s, gains in worker productivity and strong consumer demand, and government investments in research and development.\n\n### Response:", "task": "transmla_alpaca", "index": 121}
+{"prompt": "### Instruction:\nConver the temperature from Fahrenheit to Celsius.\n\n### Input:\n94F\n\n### Response:", "task": "transmla_alpaca", "index": 122}
+{"prompt": "### Instruction:\nConstruct a phrase using the given words\n\n### Input:\nPandemic, challenge, action\n\n### Response:", "task": "transmla_alpaca", "index": 123}
+{"prompt": "### Instruction:\nFind the synonyms of the following word: 'Tenacious'.\n\n### Response:", "task": "transmla_alpaca", "index": 124}
+{"prompt": "### Instruction:\nSuggest a good restaurant.\n\n### Input:\nLos Angeles, CA\n\n### Response:", "task": "transmla_alpaca", "index": 125}
+{"prompt": "### Instruction:\nCalculate the area of the triangle.\n\n### Input:\nBase: 5cm; Height: 6cm\n\n### Response:", "task": "transmla_alpaca", "index": 126}
+{"prompt": "### Instruction:\nRewrite the sentence with more descriptive words.\n\n### Input:\nThe game is fun.\n\n### Response:", "task": "transmla_alpaca", "index": 127}
+{"prompt": "### Instruction:\nGenerate a creative birthday wish for a friend.\n\n### Response:", "task": "transmla_alpaca", "index": 128}
+{"prompt": "### Instruction:\nMake the second sentence shorter.\n\n### Input:\nWinter is usually the coldest season of the year. Snow is a common element during winter.\n\n### Response:", "task": "transmla_alpaca", "index": 129}
+{"prompt": "### Instruction:\nFind the solution to the quadratic equation.\n\n### Input:\n3x² + 7x - 4 = 0\n\n### Response:", "task": "transmla_alpaca", "index": 130}
+{"prompt": "### Instruction:\nFind the average of these three numbers.\n\n### Input:\n2, 5, 10\n\n### Response:", "task": "transmla_alpaca", "index": 131}
+{"prompt": "### Instruction:\nRewrite the sentence in a different tense.\n\n### Input:\nHe asked her to join him for lunch.\n\n### Response:", "task": "transmla_alpaca", "index": 132}
+{"prompt": "### Instruction:\nClassify the following data with three labels.\n\n### Input:\nfjsklfjdsklfjsklfjsklfjs\n\n### Response:", "task": "transmla_alpaca", "index": 133}
+{"prompt": "### Instruction:\nCompose a five word sentence describing your day.\n\n### Response:", "task": "transmla_alpaca", "index": 134}
+{"prompt": "### Instruction:\nDescribe the following painting in one sentence.\n\n### Input:\nAttached Painting\n\n### Response:", "task": "transmla_alpaca", "index": 135}
+{"prompt": "### Instruction:\nSearch the web and find the title of the longest novel.\n\n### Response:", "task": "transmla_alpaca", "index": 136}
+{"prompt": "### Instruction:\nChange the following sentence from the singular form to the plural form.\n\n### Input:\nThe cat is drinking.\n\n### Response:", "task": "transmla_alpaca", "index": 137}
+{"prompt": "### Instruction:\nCompile a list of 5 US states located in the Mid West.\n\n### Response:", "task": "transmla_alpaca", "index": 138}
+{"prompt": "### Instruction:\nAnalyze the following sentence and find the direct object.\n\n### Input:\nShe wrote a book.\n\n### Response:", "task": "transmla_alpaca", "index": 139}
+{"prompt": "### Instruction:\nDuring the last member meeting, create a list of 5 ideas to improve the club.\n\n### Response:", "task": "transmla_alpaca", "index": 140}
+{"prompt": "### Instruction:\nEdit the following sentence to correct the grammar and syntax errors\n\n### Input:\nYou was late to the party\n\n### Response:", "task": "transmla_alpaca", "index": 141}
+{"prompt": "### Instruction:\nCreate a questions that can be answered using the following sentence.\n\n### Input:\n\"It was a beautiful day\"\n\n### Response:", "task": "transmla_alpaca", "index": 142}
+{"prompt": "### Instruction:\nWrite a simple definition of the word \"economics\".\n\n### Response:", "task": "transmla_alpaca", "index": 143}
+{"prompt": "### Instruction:\nFind the cutoff score for successful completion of the exam\n\n### Input:\nThe exam had 100 multiple-choice questions with 4 options each\n\n### Response:", "task": "transmla_alpaca", "index": 144}
+{"prompt": "### Instruction:\nGenerate a topic sentence to introduce the following text.\n\n### Input:\nAmidst increasing violence in the region, many civilians are fleeing their homes in search of safety.\n\n### Response:", "task": "transmla_alpaca", "index": 145}
+{"prompt": "### Instruction:\nWrite a function to calculate the factorial of a given number.\n\n### Response:", "task": "transmla_alpaca", "index": 146}
+{"prompt": "### Instruction:\nWrite a function to convert a given string to uppercase.\n\n### Response:", "task": "transmla_alpaca", "index": 147}
+{"prompt": "### Instruction:\nExtract the positive integers from an array?\n\n### Input:\narr = [5,-2,8,-7,3,-1,0,5]\n\n### Response:", "task": "transmla_alpaca", "index": 148}
+{"prompt": "### Instruction:\nCalculate the square root of a given number.\n\n### Response:", "task": "transmla_alpaca", "index": 149}
+{"prompt": "### Instruction:\nReverse a linked list.\n\n### Response:", "task": "transmla_alpaca", "index": 150}
+{"prompt": "### Instruction:\nCompute the longest increasing subsequence of a given array?\n\n### Input:\narr = [7, 10, 8, 11, 9, 5]\n\n### Response:", "task": "transmla_alpaca", "index": 151}
+{"prompt": "### Instruction:\nDesign an algorithm to find the maximum profit of a stock buy and sell?\n\n### Response:", "task": "transmla_alpaca", "index": 152}
+{"prompt": "### Instruction:\nGiven two strings, check whether one string is a rotation of another?\n\n### Input:\ns1 = ‘waterbottle’\ns2 = ‘erbottlewat’\n\n### Response:", "task": "transmla_alpaca", "index": 153}
+{"prompt": "### Instruction:\nGiven an array of integers, return the first repeating element.\n\n### Input:\narr = [3, 6, 7, 1, 4, 6, 7]\n\n### Response:", "task": "transmla_alpaca", "index": 154}
+{"prompt": "### Instruction:\nFind the two non-repeating elements in an array of repeating elements?\n\n### Input:\narr = [2, 3, 7, 9, 11, 2, 3, 11]\n\n### Response:", "task": "transmla_alpaca", "index": 155}
+{"prompt": "### Instruction:\nGiven a binary tree, check if it is a binary search tree?\n\n### Response:", "task": "transmla_alpaca", "index": 156}
+{"prompt": "### Instruction:\nFind the maximum profit that can be earned from a given sequence of transactions?\n\n### Input:\narr = [100, 180, 260, 310, 40, 535, 695]\n\n### Response:", "task": "transmla_alpaca", "index": 157}
+{"prompt": "### Instruction:\nCalculate the amount of money in a bank account with an initial $100 deposit and an interest rate of 6%, compounded annually\n\n### Response:", "task": "transmla_alpaca", "index": 158}
+{"prompt": "### Instruction:\nGive me a detailed overview of the framework of a web service.\n\n### Response:", "task": "transmla_alpaca", "index": 159}
+{"prompt": "### Instruction:\nCreate a timeline describing the history of the internet\n\n### Response:", "task": "transmla_alpaca", "index": 160}
+{"prompt": "### Instruction:\nParaphrase the following sentence\n\n### Input:\nThe scientists conducted a rigorous experiment\n\n### Response:", "task": "transmla_alpaca", "index": 161}
+{"prompt": "### Instruction:\nDevelop a web-based application that does the following\n\n### Input:\nSorts images according to category\n\n### Response:", "task": "transmla_alpaca", "index": 162}
+{"prompt": "### Instruction:\nDescribe the pros and cons of the following policy\n\n### Input:\nProviding free college education\n\n### Response:", "task": "transmla_alpaca", "index": 163}
+{"prompt": "### Instruction:\nDesign a post for a social media account to promote the following product\n\n### Input:\nFresh fruit smoothie\n\n### Response:", "task": "transmla_alpaca", "index": 164}
+{"prompt": "### Instruction:\nSummarize the following article\n\n### Input:\nhttps://www.nytimes.com/2010/07/05/business/global/05phone.html\n\n### Response:", "task": "transmla_alpaca", "index": 165}
+{"prompt": "### Instruction:\nCreate a job description for the following role\n\n### Input:\nData Analytics Consultant\n\n### Response:", "task": "transmla_alpaca", "index": 166}
+{"prompt": "### Instruction:\nIdentify the correct order for the following commands\n\n### Input:\npack, prepare, travel\n\n### Response:", "task": "transmla_alpaca", "index": 167}
+{"prompt": "### Instruction:\nCreate a survey question to measure customer satisfaction\n\n### Response:", "task": "transmla_alpaca", "index": 168}
+{"prompt": "### Instruction:\nCreate a list of 10 different animals\n\n### Response:", "task": "transmla_alpaca", "index": 169}
+{"prompt": "### Instruction:\nSuggest a good idea for a family photoshoot.\n\n### Response:", "task": "transmla_alpaca", "index": 170}
+{"prompt": "### Instruction:\nCreate a response for a customer's email about a refund issue.\n\n### Input:\nDear [Company],\n\nI recently purchased a product from your store and I'm disappointed with the quality. I would like to request a refund.\n\n### Response:", "task": "transmla_alpaca", "index": 171}
+{"prompt": "### Instruction:\nSummarize the given news article in one sentence.\n\n### Input:\nIn the latest budget announcement, the Chancellor has promised to introduce a new employment allowance to help employees of small businesses.\n\n### Response:", "task": "transmla_alpaca", "index": 172}
+{"prompt": "### Instruction:\nProvide five adjectives that describe a particular animal.\n\n### Input:\nLion\n\n### Response:", "task": "transmla_alpaca", "index": 173}
+{"prompt": "### Instruction:\nRearrange the words to create a complete sentence.\n\n### Input:\nUnderwater creatures are fascinating\n\n### Response:", "task": "transmla_alpaca", "index": 174}
+{"prompt": "### Instruction:\nWrite a story that begins with the following sentence.\n\n### Input:\nShe opened the door to find a tall figure cloaked in shadows.\n\n### Response:", "task": "transmla_alpaca", "index": 175}
+{"prompt": "### Instruction:\nConvert the given sentence into active voice.\n\n### Input:\nOne hundred and fifty books were sold.\n\n### Response:", "task": "transmla_alpaca", "index": 176}
+{"prompt": "### Instruction:\nExplain why a given topic is important.\n\n### Input:\nEnvironmental protection\n\n### Response:", "task": "transmla_alpaca", "index": 177}
+{"prompt": "### Instruction:\nDescribe the sound of the given object.\n\n### Input:\nWind chime\n\n### Response:", "task": "transmla_alpaca", "index": 178}
+{"prompt": "### Instruction:\nRewrite the given sentence using a different but similar word.\n\n### Input:\nShe partook in the event.\n\n### Response:", "task": "transmla_alpaca", "index": 179}
+{"prompt": "### Instruction:\nClassify the given input as either a poem, story, or song.\n\n### Input:\nOnce upon a midnight dreary, while I pondered, weak and weary.\n\n### Response:", "task": "transmla_alpaca", "index": 180}
+{"prompt": "### Instruction:\nCreate a title for the following description.\n\n### Input:\nA story about a journey of self-discovery by a young girl.\n\n### Response:", "task": "transmla_alpaca", "index": 181}
+{"prompt": "### Instruction:\nRewrite the given sentence in a more formal tone.\n\n### Input:\nI had to go to the store real quick.\n\n### Response:", "task": "transmla_alpaca", "index": 182}
+{"prompt": "### Instruction:\nWrite a few sentences about a given historical figure.\n\n### Input:\nAmelia Earhart\n\n### Response:", "task": "transmla_alpaca", "index": 183}
+{"prompt": "### Instruction:\nGenerate a list of questions related to a given topic.\n\n### Input:\nInnovation\n\n### Response:", "task": "transmla_alpaca", "index": 184}
+{"prompt": "### Instruction:\nCreate a slogan for a given product.\n\n### Input:\nHealthy snack\n\n### Response:", "task": "transmla_alpaca", "index": 185}
+{"prompt": "### Instruction:\nCategorize the following text into one of the two sentiment classes: positive or negative.\n\n### Input:\nI didn't like the product very much because it was too slow and not user friendly.\n\n### Response:", "task": "transmla_alpaca", "index": 186}
+{"prompt": "### Instruction:\nSummarize the paragraph into a sentence.\n\n### Input:\nWhen buying furniture, it's important to take into account the overall look and feel of the space. That means that you should ask yourself if the pieces you are selecting are a good match for the existing furnishings as well as what you imagine the overall style to be.\n\n### Response:", "task": "transmla_alpaca", "index": 187}
+{"prompt": "### Instruction:\nMake the following sentence more concise.\n\n### Input:\nI have a really bad cold and it is making me feeling really miserable.\n\n### Response:", "task": "transmla_alpaca", "index": 188}
+{"prompt": "### Instruction:\nTransform the following sentence into a yes/no question.\n\n### Input:\nIt is going to rain tomorrow.\n\n### Response:", "task": "transmla_alpaca", "index": 189}
+{"prompt": "### Instruction:\nCompose a tweet that addresses the issue of environmental degradation.\n\n### Response:", "task": "transmla_alpaca", "index": 190}
+{"prompt": "### Instruction:\nReplace the underlined words with appropriate synonyms.\n\n### Input:\nThe robbers snitched on their partners.\n\n### Response:", "task": "transmla_alpaca", "index": 191}
+{"prompt": "### Instruction:\nCorrect the grammatical errors in the sentence.\n\n### Input:\nShe come to the store for supplies.\n\n### Response:", "task": "transmla_alpaca", "index": 192}
+{"prompt": "### Instruction:\nIdentify the type of the relationship between the two words in the sentence.\n\n### Input:\nThe car passed the truck.\n\n### Response:", "task": "transmla_alpaca", "index": 193}
+{"prompt": "### Instruction:\nCompose an informative sentence explaining the given term.\n\n### Input:\nGreen bonds\n\n### Response:", "task": "transmla_alpaca", "index": 194}
+{"prompt": "### Instruction:\nRewrite the following sentence without changing the meaning.\n\n### Input:\nThe sales report was not accurate.\n\n### Response:", "task": "transmla_alpaca", "index": 195}
+{"prompt": "### Instruction:\nWhat's the output of this code?\n\n### Input:\nx = [1, 2, 3, 4]\ny = [i**2 for i in x]\n\n### Response:", "task": "transmla_alpaca", "index": 196}
+{"prompt": "### Instruction:\nWrite a short review for the novel \"The Catcher in the Rye\".\n\n### Response:", "task": "transmla_alpaca", "index": 197}
+{"prompt": "### Instruction:\nIdentify the following animal.\n\n### Input:\nIt has thick fur, a long tail, and pointed ears.\n\n### Response:", "task": "transmla_alpaca", "index": 198}
+{"prompt": "### Instruction:\nDescribe the impact of the coronavirus on the economy.\n\n### Response:", "task": "transmla_alpaca", "index": 199}

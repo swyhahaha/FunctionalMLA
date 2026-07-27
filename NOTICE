@@ -1,0 +1,14 @@
+Functional Reconstruction for MLA Draft Models
+
+This research artifact includes modifications and integration code derived
+from the public TransMLA implementation:
+https://github.com/MuLabPKU/TransMLA
+
+It also includes MHA2MLA-compatible conversion and runtime components derived
+from the Apache-2.0-licensed MHA2MLA implementation:
+https://github.com/JT-Ushio/MHA2MLA
+
+The Functional Reconstruction objective, matched experimental protocol,
+speculative-decoding integration, and artifact validation code are additions
+made for the accompanying anonymous submission.
+

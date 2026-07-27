@@ -1,0 +1,41 @@
+{
+  "schema": "functional-mla-benchmark-manifest-v1",
+  "description": "Frozen 200-prompt workloads used for every result row.",
+  "task_order": [
+    "humaneval",
+    "alpaca",
+    "nq",
+    "cnn_dm"
+  ],
+  "datasets": {
+    "humaneval": {
+      "path": "data/benchmarks/humaneval.jsonl",
+      "count": 200,
+      "max_tokens": 128,
+      "sha256": "61505791ef59429de97037160053bd0b7cc64f15527807a3c8e66c951ebbc04e",
+      "duplicate_count": 36
+    },
+    "alpaca": {
+      "path": "data/benchmarks/alpaca.jsonl",
+      "count": 200,
+      "max_tokens": 128,
+      "sha256": "3e7d7ce28411fa25ae5f2015f240cd23abf72e1a72ae9b2908f3098bcc4b0476",
+      "duplicate_count": 0
+    },
+    "nq": {
+      "path": "data/benchmarks/nq.jsonl",
+      "count": 200,
+      "max_tokens": 128,
+      "sha256": "4018502a1c368a9421cf05a5dfc224100ebd30b5eca67377e24306a121a8c771",
+      "duplicate_count": 0
+    },
+    "cnn_dm": {
+      "path": "data/benchmarks/cnn_dm.jsonl",
+      "count": 200,
+      "max_tokens": 128,
+      "sha256": "3ad65fe57add510e7f8594435a4d1deec985a97c65d3919069735fdcf3d777c9",
+      "duplicate_count": 0
+    }
+  }
+}
+

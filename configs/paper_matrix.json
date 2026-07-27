@@ -1,0 +1,112 @@
+{
+  "schema": "functional-mla-paper-matrix-v1",
+  "methods": [
+    "Native GQA/MHA Draft",
+    "Partial-RoPE Reconstruction",
+    "Functional Reconstruction (Ours)"
+  ],
+  "converters": [
+    "TransMLA",
+    "MHA2MLA"
+  ],
+  "backends": [
+    "HF",
+    "vLLM"
+  ],
+  "datasets": [
+    "HumanEval",
+    "Alpaca",
+    "NQ",
+    "CNN/DM"
+  ],
+  "shared_reconstruction": {
+    "dataset": "tatsu-lab/alpaca",
+    "batch_size": 1,
+    "steps_per_layer": 300,
+    "learning_rate": 0.0001,
+    "optimizer": "AdamW",
+    "seed": 42
+  },
+  "shared_decoding": {
+    "num_prompts": 200,
+    "max_generated_tokens": 128,
+    "temperature": 0.0,
+    "batch_size": 1,
+    "vllm_tensor_parallel_size": 2,
+    "vllm_max_model_len": 1024,
+    "vllm_gpu_memory_utilization": 0.72,
+    "vllm_max_num_seqs": 1,
+    "vllm_max_num_batched_tokens": 1024
+  },
+  "lanes": {
+    "llama-1b-to-8b": {
+      "draft": "meta-llama/Llama-3.2-1B-Instruct",
+      "verifier": "meta-llama/Llama-3.1-8B-Instruct",
+      "gamma": 4,
+      "calibration_samples": 16,
+      "calibration_sequence_length": 512,
+      "transmla": {
+        "rope_dim": 64,
+        "kv_lora_rank": 512,
+        "freqfold": 4
+      },
+      "mha2mla": {
+        "rope_dim": 64,
+        "low_rank_per_kv_head": 56,
+        "total_kv_rank": 448
+      }
+    },
+    "llama-3b-to-8b": {
+      "draft": "meta-llama/Llama-3.2-3B-Instruct",
+      "verifier": "meta-llama/Llama-3.1-8B-Instruct",
+      "gamma": 3,
+      "calibration_samples": 16,
+      "calibration_sequence_length": 512,
+      "transmla": {
+        "rope_dim": 128,
+        "kv_lora_rank": 448,
+        "freqfold": 4
+      },
+      "mha2mla": {
+        "rope_dim": 128,
+        "low_rank_per_kv_head": 56,
+        "total_kv_rank": 448
+      }
+    },
+    "qwen-1.5b-to-7b": {
+      "draft": "Qwen/Qwen2.5-1.5B-Instruct",
+      "verifier": "Qwen/Qwen2.5-7B-Instruct",
+      "gamma": 4,
+      "calibration_samples": 8,
+      "calibration_sequence_length": 256,
+      "transmla": {
+        "rope_dim": 64,
+        "kv_lora_rank": 256,
+        "freqfold": 4
+      },
+      "mha2mla": {
+        "rope_dim": 64,
+        "low_rank_per_kv_head": 192,
+        "total_kv_rank": 384
+      }
+    },
+    "qwen-3b-to-7b": {
+      "draft": "Qwen/Qwen2.5-3B-Instruct",
+      "verifier": "Qwen/Qwen2.5-7B-Instruct",
+      "gamma": 3,
+      "calibration_samples": 8,
+      "calibration_sequence_length": 256,
+      "transmla": {
+        "rope_dim": 64,
+        "kv_lora_rank": 256,
+        "freqfold": 4
+      },
+      "mha2mla": {
+        "rope_dim": 64,
+        "low_rank_per_kv_head": 192,
+        "total_kv_rank": 384
+      }
+    }
+  }
+}
+

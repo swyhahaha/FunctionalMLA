@@ -1,0 +1,3 @@
+-r requirements.txt
+vllm==0.8.4
+
