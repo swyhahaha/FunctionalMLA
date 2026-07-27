@@ -1,4 +1,4 @@
-# Functional Reconstruction for MLA Draft Models
+# FunctionalMLA
 
 This is the anonymous artifact for **Beyond KV Reconstruction: Functional
 Reconstruction for MLA Draft Models in Speculative Decoding**.
@@ -192,4 +192,3 @@ This artifact extends the public
 [TransMLA](https://github.com/MuLabPKU/TransMLA) and
 [MHA2MLA](https://github.com/JT-Ushio/MHA2MLA) implementations. See `NOTICE`
 for provenance details.
-
