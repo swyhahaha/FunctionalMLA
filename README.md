@@ -1,7 +1,8 @@
 # FunctionalMLA
 
-This is the anonymous artifact for **Beyond KV Reconstruction: Functional
-Reconstruction for MLA Draft Models in Speculative Decoding**.
+This is the official implementation and evaluation artifact for **Beyond KV
+Reconstruction: Functional Reconstruction for MLA Draft Models in Speculative
+Decoding**, by Weiye Shi, Fanxu Meng, and Muhan Zhang.
 
 The repository studies converted MLA models as speculative-decoding drafts.
 It supports two conversion families:

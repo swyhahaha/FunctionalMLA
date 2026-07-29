@@ -67,7 +67,7 @@ class ArtifactIntegrityTest(unittest.TestCase):
         self.assertEqual(len(cells), 48)
         self.assertEqual(set(cells.values()), {4})
 
-    def test_anonymous_release_has_no_known_identifiers(self) -> None:
+    def test_release_has_no_private_identifiers(self) -> None:
         forbidden = (
             "shi" + "weiye",
             "swy" + "hahaha",
